@@ -3,8 +3,8 @@
 
 ## Week 1
 * Day 1: Create first sprint plan, get data model reviewed and finalized, create fake data to test DB
-* Day 2: Test database (updating/editing a ride, uploading imgs), Flask image upload
-* Day 3: User management system (http://flask-user.readthedocs.io/en/latest/), User login (https://flask-login.readthedocs.io/en/latest/), draw routes diagram
+* Day 2: Test database (updating/editing a ride, uploading imgs), Flask image upload, draw routes diagram
+* Day 3: User management system (http://flask-user.readthedocs.io/en/latest/), User login (https://flask-login.readthedocs.io/en/latest/),
 * Day 4: Research Google Distance Matrix API, Google Places API, test how to edit/update a trip
 * Day 5: Research Flask search function (https://pythonhosted.org/Flask-WhooshAlchemy/)
 
