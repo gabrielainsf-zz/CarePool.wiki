@@ -6,7 +6,7 @@
 * Day 2: Test database (updating/editing a ride, uploading imgs), Flask image upload
 * Day 3: User management system, draw routes diagram
 * Day 4: Research Google Distance Matrix API, Google Places API, test how to edit/update a trip
-* Day 5: 
+* Day 5: Research Flask search function
 
 ## Week 2
 * Day 6: Research/implement Twilio webchat API
