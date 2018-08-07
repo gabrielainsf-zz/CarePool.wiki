@@ -9,6 +9,7 @@
 * Take the last 20 minutes to reflect and adjust plan for the following day
 * Currently adding/erasing questions as answered in one Issues column
 * Keeping track of to-do in Issues and wiki -- possibly redundant? I partially feel like they serve different purposes. It's easier to see the day-to-day here.
+* ^^ Nevermind! Going to use Issues--easier to keep track of.
 
 ### Personal
 * No more sugary coffee drinks!
