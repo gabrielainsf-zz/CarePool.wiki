@@ -5,7 +5,7 @@
 * Day 1: Create first sprint plan, get data model reviewed and finalized, create fake data to test DB, draw routes diagram
 * Day 2: Test database (updating/editing a ride, uploading imgs)
 * Day 3: Write integration tests!
-* Day 4: Research Google Distance Matrix API, Google Places API, test how to edit/update a trip
+* Day 4: Research Google Distance Matrix API, Google Places API
 * Day 5: Research with AJAX,
 
 ## Week 2
