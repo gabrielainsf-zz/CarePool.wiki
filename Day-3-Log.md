@@ -1,6 +1,8 @@
 # Learnings/Realizations:
 ## Technical
 * Create testing db separate from production db
+* The strings in assertIn in python unittest are case-sensitive!
+* Creating multiple classes for tests are handy when organizing/thinking about what exactly I want to test (e.g., a class of tests when use is logged in or not)
 
 ## Work Flow
 
