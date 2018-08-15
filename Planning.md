@@ -6,8 +6,10 @@
 * Day 2: Test database (updating/editing a ride)
 * Day 3: Write integration tests!
 * Day 4: Research Google Distance Matrix API, Google Places API
-* Day 5: Research with AJAX,
+* Day 5: Implement Google Place Autocomplete API
 
 ## Week 2
-* Day 6: Research/implement Twilio webchat API
-* Day 8: Flask image/file upload (http://flask.pocoo.org/docs/0.12/patterns/fileuploads/), User login (https://flask-login.readthedocs.io/en/latest/)
+* Day 6: Implement Google Distance Matrix API
+* Day 7: Go through back-end issues and resolve, meet with advisor, research/implement Twilio webchat API
+* Day 8: Add React to homepage, write Jasmine tests
+* Day 9: Flask image/file upload (http://flask.pocoo.org/docs/0.12/patterns/fileuploads/), User login (https://flask-login.readthedocs.io/en/latest/)
