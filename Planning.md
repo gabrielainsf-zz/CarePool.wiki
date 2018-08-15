@@ -10,6 +10,6 @@
 
 ## Week 2
 * Day 6: Implement Google Distance Matrix API
-* Day 7: Go through back-end issues and resolve, meet with advisor, research/implement Twilio webchat API
+* Day 7: Go through back-end issues and resolve, meet with advisor, research/implement Twilio SMS API
 * Day 8: Add React to homepage, write Jasmine tests
 * Day 9: Flask image/file upload (http://flask.pocoo.org/docs/0.12/patterns/fileuploads/), User login (https://flask-login.readthedocs.io/en/latest/)
